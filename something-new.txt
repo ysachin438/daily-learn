@@ -1,0 +1,25 @@
+-- Steps to Stash your Current Work and Start something new without committing your changes.
+
+-- to stash all your work
+git stash -u -m "write_your_message"
+
+# 1. Check which branch you are currently on
+git branch --show-current
+
+# 2. See your saved stashes
+git stash list
+
+# 3. Inspect the latest stash
+git stash show --stat stash@{0}
+
+# 4. Restore it
+git stash apply stash@{0}
+
+# 5. Remove From Stash
+git stash drop 'stash@{0}'
+
+# Search Branch via Keyword
+git branch --list "*onboarding*"
+
+#list all branches
+git branch -a | grep -i "your_keyword"
